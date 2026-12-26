@@ -1,0 +1,1 @@
+{"bytes": 86547864, "parts": [{"file": "state-00.bin", "size": 16777216}, {"file": "state-01.bin", "size": 16777216}, {"file": "state-02.bin", "size": 16777216}, {"file": "state-03.bin", "size": 16777216}, {"file": "state-04.bin", "size": 16777216}, {"file": "state-05.bin", "size": 2661784}], "disk": 1468006400, "chunk": 524288, "memory": 402653184}

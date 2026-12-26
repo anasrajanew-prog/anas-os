@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-edition="aurora">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anas OS</title>
+<meta name="description" content="Anas OS is a free operating system in six editions. Use it right here in your browser, or download it for your PC.">
+<link rel="icon" href="img/aurora.svg" id="favicon"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wall" aria-hidden="true"><img id="wallA" alt=""><img id="wallB" alt=""></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<main id="main">
+<section class="hero" id="top">
+  <h1>Anas OS</h1>
+  <p class="lead">A free operating system for your PC, in six editions.<br>Pick one from the taskbar.</p>
+  <div class="row"><a class="btn main" data-iso href="#download">Download</a><a class="btn" href="#try">Use it here first</a></div>
+  <figure class="shot"><img id="heroShot" alt="" width="1280" height="800"></figure>
+</section>
+
+<section class="try" id="try">
+  <div class="text"><h2>Use it right here</h2><p>This is Anas OS actually running, inside this page. Open the Start menu, play a game, write a note. Nothing you do can touch your own computer.</p></div>
+  <div class="window" id="vmWindow">
+    <div class="bar"><img src="img/aurora.svg" alt="" class="edLogo" width="18" height="18"><span id="vmTitle">Anas OS</span><span class="grow"></span><button id="vmFull" type="button" hidden>Full screen</button><button id="vmReset" type="button" hidden>Restart</button></div>
+    <div class="screen" id="vmScreen"><div id="vmText"></div><canvas id="vmCanvas" tabindex="0" aria-label="Anas OS screen"></canvas>
+      <div class="cover" id="vmCover"><button class="btn main" id="vmStart" type="button">Turn it on</button><p id="vmNote">Downloads about <span id="vmSize">90 MB</span>. Best on a computer.</p><progress id="vmBar" max="100" value="0" hidden></progress></div>
+    </div>
+  </div>
+  <div class="apps" id="vmApps" hidden><span>Open</span><button type="button" data-open="files">Files</button><button type="button" data-open="mines">Mines</button><button type="button" data-open="chess">Chess</button><button type="button" data-open="2048">2048</button><button type="button" data-open="notes">Notes</button><button type="button" data-open="terminal">Terminal</button></div>
+  <p class="small">The version in this page is a smaller, slower copy so it fits in a browser, and it has no internet. On a real PC, Anas OS runs at full speed.</p>
+</section>
+
+<section class="editions" id="download">
+  <h2>Six editions, one system</h2>
+  <p>They all work the same way. The look and the apps are what change.</p>
+  <div id="list"></div>
+</section>
+
+<section class="keys">
+  <h2>Keys you already know</h2>
+  <dl>
+    <div><dt><kbd>Win</kbd></dt><dd>Start menu</dd></div>
+    <div><dt><kbd>Win</kbd><kbd>Shift</kbd><kbd>S</kbd></dt><dd>Snip part of the screen</dd></div>
+    <div><dt><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Esc</kbd></dt><dd>Task Manager</dd></div>
+    <div><dt><kbd>Win</kbd><kbd>E</kbd></dt><dd>Your files</dd></div>
+    <div><dt><kbd>Win</kbd><kbd>L</kbd></dt><dd>Lock the screen</dd></div>
+    <div><dt><kbd>Win</kbd><kbd>V</kbd></dt><dd>Things you copied</dd></div>
+  </dl>
+</section>
+
+<section class="install" id="install">
+  <h2>Put it on your PC</h2>
+  <ol>
+    <li><h3>Download an edition</h3><p>You get one file that ends in <b>.iso</b>.</p></li>
+    <li><h3>Put it on a USB stick</h3><p>Use a stick of 4 GB or more with <a href="https://etcher.balena.io/">balenaEtcher</a>. Everything on the stick is erased.</p></li>
+    <li><h3>Start your PC from the stick</h3><p>Restart and tap the boot menu key. It is <b>F9</b> on HP, <b>F12</b> on Dell and Lenovo, and <b>F8</b> on Asus.</p></li>
+    <li><h3>Try it, then install</h3><p>Anas OS runs from the stick first, so you can look around. When you like it, open <b>Install Anas OS</b> on the desktop.</p></li>
+  </ol>
+  <p class="warn"><b>Before you install:</b> copy your photos and files somewhere safe. “Erase disk” deletes everything on that disk. “Install alongside” keeps what you have.</p>
+  <p>You need a 64-bit PC with 2 GB of memory (4 GB is better) and 20 GB of free space. Phones, tablets and Macs with Apple chips will not work.</p>
+</section>
+
+<footer><p>Anas OS is made by Anas. It is built on <a href="https://www.debian.org/">Debian</a> and hundreds of other free projects, but it is not made or approved by Debian.</p>
+<p>The browser version runs on <a href="https://github.com/copy/v86">v86</a>. The theme is based on <a href="https://github.com/vinceliuice/Orchis-theme">Orchis</a>. Source code for every package is at <a href="https://sources.debian.org/">sources.debian.org</a>.</p></footer>
+</main>
+
+<nav class="taskbar" aria-label="Anas OS taskbar">
+  <div class="left"><a href="#top">Home</a><a href="#try">Try it</a><a href="#download">Download</a><a href="#install">Install</a></div>
+  <div class="picker" id="picker" role="radiogroup" aria-label="Edition"></div>
+  <div class="clock"><b id="clock"></b><span id="date"></span></div>
+</nav>
+<script src="editions.js"></script><script src="app.js"></script>
+</body></html>
